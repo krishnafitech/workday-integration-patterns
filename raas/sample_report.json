@@ -1,0 +1,107 @@
+{
+ "Report_Entry": [
+  {
+   "Company": "CO100",
+   "Ledger_Account": "1000",
+   "Ledger_Account_Name": "Cash",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "820861.69"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "1000",
+   "Ledger_Account_Name": "Cash",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "806089.48"
+  },
+  {
+   "Company": "CO100",
+   "Ledger_Account": "1200",
+   "Ledger_Account_Name": "Accounts Receivable",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "-798207.54"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "1200",
+   "Ledger_Account_Name": "Accounts Receivable",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "-747230.41"
+  },
+  {
+   "Company": "CO100",
+   "Ledger_Account": "2100",
+   "Ledger_Account_Name": "Accrued Liabilities",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "603897.98"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "2100",
+   "Ledger_Account_Name": "Accrued Liabilities",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "424745.98"
+  },
+  {
+   "Company": "CO100",
+   "Ledger_Account": "4000",
+   "Ledger_Account_Name": "Revenue",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "305514.72"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "4000",
+   "Ledger_Account_Name": "Revenue",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "-345354.38"
+  },
+  {
+   "Company": "CO100",
+   "Ledger_Account": "6100",
+   "Ledger_Account_Name": "Salaries",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "190699.5"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "6100",
+   "Ledger_Account_Name": "Salaries",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "192243.12"
+  },
+  {
+   "Company": "CO100",
+   "Ledger_Account": "6200",
+   "Ledger_Account_Name": "Travel",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "146167.23"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account": "6200",
+   "Ledger_Account_Name": "Travel",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "-614910.83"
+  },
+  {
+   "Company": "CO200",
+   "Ledger_Account_Name": "Suspense",
+   "Period": "2026-06",
+   "Currency": "USD",
+   "Ending_Balance": "1250.00"
+  }
+ ]
+}
