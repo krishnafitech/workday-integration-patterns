@@ -2,7 +2,7 @@
 
 Practical patterns, checklists and Python samples for Workday integrations, focused on finance: Workday Financials, Workday HCM data for planning, and loads into Workday Adaptive Planning.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A. More at [financeaidata.com](https://financeaidata.com/).
+By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
 
 ## What is inside
 
