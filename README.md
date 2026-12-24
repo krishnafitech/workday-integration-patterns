@@ -40,4 +40,5 @@ python raas/raas_client.py --demo
 - [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture)
 
 ## License
-MIT
+
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
