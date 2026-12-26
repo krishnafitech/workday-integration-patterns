@@ -34,11 +34,10 @@ python raas/raas_client.py --demo
 - Workday is a trademark of Workday, Inc. This repo is not affiliated with Workday.
 
 ## Related
-- [financeaidata](https://github.com/krishnafitech/financeaidata)
 - [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents)
 - [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit)
 - [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture)
 
 ## License
 
-MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026 krishnafitech. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
